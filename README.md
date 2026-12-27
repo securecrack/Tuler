@@ -28,6 +28,10 @@
 | --- | --- | --- |
 | Paste links, filter by platform, optional YouTube search | Add labeled accounts and open their sign-in pages | Embedded platform session with one-tap save to feed |
 
+## Download
+
+Grab the ready-to-install APK from the [latest release](https://github.com/securecrack/Tuler/releases/latest) (`Tuler-v1.0.0.apk`). Android 8.0+ (API 26), allow installation from unknown sources when prompted.
+
 ## Build
 
 **Requirements:** Android Studio (JDK 17 or 21), Android SDK platform 35, Gradle 8.10.2 (wrapper included).
