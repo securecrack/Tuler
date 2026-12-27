@@ -33,7 +33,7 @@
 **Requirements:** Android Studio (JDK 17 or 21), Android SDK platform 35, Gradle 8.10.2 (wrapper included).
 
 ```bash
-git clone https://github.com/<your-username>/Tuler.git
+git clone https://github.com/securecrack/Tuler.git
 cd Tuler
 ./gradlew assembleDebug      # macOS / Linux
 gradlew.bat assembleDebug    # Windows
