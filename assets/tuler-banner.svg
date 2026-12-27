@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Tuler banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#211A0E"/>
+      <stop offset="100%" stop-color="#14100A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD85E"/>
+      <stop offset="100%" stop-color="#F5B301"/>
+    </linearGradient>
+    <g id="hex">
+      <path d="M0 -46 39.8 -23 39.8 23 0 46 -39.8 23 -39.8 -23Z" fill="none" stroke="#FFC933" stroke-opacity="0.14" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <g>
+    <use href="#hex" x="760" y="60"/><use href="#hex" x="840" y="106"/><use href="#hex" x="920" y="60"/>
+    <use href="#hex" x="1000" y="106"/><use href="#hex" x="1080" y="60"/><use href="#hex" x="1160" y="106"/>
+    <use href="#hex" x="760" y="196"/><use href="#hex" x="840" y="242"/><use href="#hex" x="920" y="196"/>
+    <use href="#hex" x="1000" y="242"/><use href="#hex" x="1080" y="196"/><use href="#hex" x="1160" y="242"/>
+    <use href="#hex" x="760" y="332"/><use href="#hex" x="840" y="378"/><use href="#hex" x="920" y="332"/>
+    <use href="#hex" x="1000" y="378"/><use href="#hex" x="1080" y="332"/><use href="#hex" x="1160" y="378"/>
+  </g>
+  <g transform="translate(900 88) scale(2.05)">
+    <path d="M54 4 94 27 94 73 54 96 14 73 14 27Z" fill="#F5B301" stroke="#3B2A00" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M54 11 88 30.5 88 69.5 54 89 20 69.5 20 30.5Z" fill="#FFD85E"/>
+    <path d="M50 38 C39 25 25 24 24 32 C23 40 36 46 48 44Z" fill="#FFF8DC" stroke="#D6A100" stroke-width="2"/>
+    <path d="M58 38 C69 25 83 24 84 32 C85 40 72 46 60 44Z" fill="#FFF8DC" stroke="#D6A100" stroke-width="2"/>
+    <path d="M49 23 C46 16 43 13 39 12 M59 23 C62 16 65 13 69 12" fill="none" stroke="#2B2116" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="39" cy="12" r="3" fill="#2B2116"/><circle cx="69" cy="12" r="3" fill="#2B2116"/>
+    <path d="M50 79 54 89 58 79Z" fill="#2B2116"/>
+    <path d="M54 35 C66.5 35 75 45 75 59 C75 72 66.5 82 54 82 C41.5 82 33 72 33 59 C33 45 41.5 35 54 35Z" fill="#FFC933" stroke="#2B2116" stroke-width="2.5"/>
+    <path d="M34.5 52 C43 56 65 56 73.5 52 L74 60 C65 64 43 64 34 60Z" fill="#2B2116"/>
+    <path d="M38 69 C45 72 63 72 70 69 L67 76.5 C61 80 47 80 41 76.5Z" fill="#2B2116"/>
+    <circle cx="54" cy="32" r="11" fill="#2B2116"/>
+    <circle cx="50.9" cy="31.5" r="2.4" fill="#FFD85E"/><circle cx="57.1" cy="31.5" r="2.4" fill="#FFD85E"/>
+  </g>
+  <text x="70" y="205" fill="url(#gold)" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="10">TULER</text>
+  <text x="74" y="255" fill="#D9C79B" font-family="Segoe UI, Arial, sans-serif" font-size="26" letter-spacing="3">ONE HIVE · EVERY FEED</text>
+  <text x="74" y="305" fill="#8F7E5C" font-family="Segoe UI, Arial, sans-serif" font-size="18">Instagram · YouTube · Facebook · Douyin</text>
+</svg>

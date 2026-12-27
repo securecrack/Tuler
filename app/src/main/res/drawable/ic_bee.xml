@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Standalone golden bee for small badges, empty states and loading -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FFF8DC"
+        android:pathData="M22,16 C16,8 7,7 6,12 C5,17 14,21 21,20 Z"
+        android:strokeColor="#D6A100"
+        android:strokeWidth="1.2" />
+    <path
+        android:fillColor="#FFF8DC"
+        android:pathData="M26,16 C32,8 41,7 42,12 C43,17 34,21 27,20 Z"
+        android:strokeColor="#D6A100"
+        android:strokeWidth="1.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21,10 C19,6 18,4 16,3 M27,10 C29,6 30,4 32,3"
+        android:strokeColor="#2B2116"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+    <path android:fillColor="#2B2116" android:pathData="M22,38 L24,44 L26,38 Z" />
+    <path
+        android:fillColor="#FFC933"
+        android:pathData="M24,14 C31,14 35,20 35,27 C35,34 30,39 24,39 C18,39 13,34 13,27 C13,20 18,14 24,14 Z"
+        android:strokeColor="#2B2116"
+        android:strokeWidth="1.5" />
+    <path android:fillColor="#2B2116" android:pathData="M14,25 C19,27 29,27 34,25 L34,29 C29,31 19,31 14,29 Z" />
+    <path android:fillColor="#2B2116" android:pathData="M16,33 C20,35 28,35 32,33 L30,36.5 C27,38 21,38 18,36.5 Z" />
+    <path
+        android:fillColor="#2B2116"
+        android:pathData="M24,7 C28,7 31,10 31,14 C31,18 28,20 24,20 C20,20 17,18 17,14 C17,10 20,7 24,7 Z" />
+    <path android:fillColor="#FFD85E" android:pathData="M20.5,13.5a1.4,1.4 0,1 1,2.8 0a1.4,1.4 0,1 1,-2.8 0" />
+    <path android:fillColor="#FFD85E" android:pathData="M24.7,13.5a1.4,1.4 0,1 1,2.8 0a1.4,1.4 0,1 1,-2.8 0" />
+</vector>
