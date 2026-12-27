@@ -30,7 +30,7 @@
 
 ## Download
 
-Grab the ready-to-install APK from the [latest release](https://github.com/securecrack/Tuler/releases/latest) (`Tuler-v1.0.0.apk`). Android 8.0+ (API 26), allow installation from unknown sources when prompted.
+Grab the ready-to-install APK from the [latest release](https://github.com/securecrack/Tuler/releases/latest). Android 7.1+ (API 25), including Nox Player and other x86 emulators. Allow installation from unknown sources when prompted.
 
 ## Build
 
